@@ -14,7 +14,7 @@ Alternatively
 * Here is details of function [date2gps](https://github.com/osqzss/gps-sdr-sim/blob/4733b8a42d0151f9358c8df0c14b9695a1b62c92/gpssim.c#L173)
 * To see the current UTC time/date, you can execute the command:
 ```
-date -u %Y/%m/%d,%H:%M:%S
+date -u +%Y/%m/%d,%H:%M:%S
 ```
 Step 3: Broadcast GPS Simulation Data from FIFO
 ```
