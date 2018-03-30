@@ -13,7 +13,7 @@ Thus, you need to modify a little bit of gpssim's source code to estimate the cu
     ieph = neph -1;
   }
 ```
-### It looks like:
+###### It looks like:
 ```
 ...
 2054:   if (ieph>=0) // ieph has been set
