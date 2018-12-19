@@ -39,6 +39,8 @@ After that, you can go to next step.
 ```
 * GPS-SDR-SIM only accepts the input variable as UTC time for "-t" [option](https://github.com/osqzss/gps-sdr-sim/blob/4733b8a42d0151f9358c8df0c14b9695a1b62c92/gpssim.c#L1834)
 * Here is details of function [date2gps](https://github.com/osqzss/gps-sdr-sim/blob/4733b8a42d0151f9358c8df0c14b9695a1b62c92/gpssim.c#L173)
+* The time input must be in UTC time and follow as a proper format YYYY/MM/DD,hh:mm:ss
+* Regarding the accuracy, The time input should not be less or more than 4 hours which was compared with the time of the first or last field in the RINEX file respectively. Otherwise, kindly download a new RINEX file. Normally, the RINEX file will be updated every 2 ~ 3 hours.
 * To see the current UTC time/date, you can execute the command:
 ```
 date -u +%Y/%m/%d,%H:%M:%S
